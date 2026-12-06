@@ -1,0 +1,26 @@
+=== Test 1: brute-force loop against alice ===
+attempt 1: FAILED (4)
+attempt 2: FAILED (3)
+attempt 3: FAILED (2)
+attempt 4: FAILED (1)
+attempt 5: LOCKED (900)
+attempt 6: LOCKED (870)
+attempt 7: LOCKED (840)
+[PASS] first 4 attempts FAILED: ['FAILED', 'FAILED', 'FAILED', 'FAILED']
+[PASS] 5th attempt triggers LOCKED: LOCKED
+[PASS] attempts 6-7 blocked: ['LOCKED', 'LOCKED']
+
+=== Test 2: correct password during lockout is still blocked ===
+[PASS] correct pw while locked: LOCKED
+
+=== Test 3: lock expires after 15 minutes ===
+[PASS] correct pw after 15 min: SUCCESS
+
+=== Test 4: success resets counter ===
+[PASS] bob correct pw: SUCCESS
+[PASS] bob counter restarted: ('FAILED', 4)
+
+=== Test 5: progressive delay ===
+[PASS] instant retry throttled: TOO_FAST
+
+RESULT: ALL TESTS PASSED

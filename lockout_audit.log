@@ -1,0 +1,8 @@
+2026-12-06 09:40:19,247 | LOCKOUT user=alice ip=203.0.113.50 failures=5 duration=900s
+2026-12-06 09:40:19,247 | BLOCKED user=alice ip=203.0.113.50 remaining=870s
+2026-12-06 09:40:19,247 | BLOCKED user=alice ip=203.0.113.50 remaining=840s
+2026-12-06 09:40:19,248 | BLOCKED user=alice ip=203.0.113.50 remaining=780s
+2026-12-06 15:16:55,583 | LOCKOUT user=alice ip=203.0.113.50 failures=5 duration=900s
+2026-12-06 15:16:55,584 | BLOCKED user=alice ip=203.0.113.50 remaining=870s
+2026-12-06 15:16:55,584 | BLOCKED user=alice ip=203.0.113.50 remaining=840s
+2026-12-06 15:16:55,585 | BLOCKED user=alice ip=203.0.113.50 remaining=780s
